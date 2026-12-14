@@ -1,5 +1,5 @@
 // 1. Declare variables for student name and marks in three subjects (out of 100)
-let studentName = "Aish Saini";
+let studentName = "Nikhil Yadav";
 let webDevMarks = 88;
 let dsaMarks = 85;
 let aiMarks = 92;
